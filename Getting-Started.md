@@ -1,4 +1,5 @@
 To start crafting custom tools, first create a Parts Bench and a Tool Crafting Station. They can both be found in the normal Workbench.
+
 <img width="573" height="259" alt="benches" src="https://github.com/user-attachments/assets/1a73aaa9-13c3-43f3-9719-a8a7901bd2d9" />
 
 Parts can be crafted in the Parts Bench and combined into a tool in the Tool Crafting Station. Each tool requires three parts from their respective top, middle, and bottom part categories. For easy identification, each part lists off its tool's type and what part location it is (e.g. Tool Type: Pickaxe, Part: Brace).
