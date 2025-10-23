@@ -417,5 +417,145 @@ Loot Pool:
 * Rare Incursion Weapons
 
 # Braces
+## Basic <img width="32" height="32" alt="BodyPickaxeBasic" src="https://github.com/user-attachments/assets/f8624d12-6c42-4b7d-ade0-db3d12baed95" />
+
+* Unlock level: Basic
+* No additional effects
+
+Possible modifiers:
+* Damage bonus: Min +**5%** | Max +**30%**
+* Armor penetration: Min +**1** | Max +**5**
+* Crit Chance: Min +**3%** | Max +**15%**
+* Knockback: Min +**20** | Max +**120**
+* Attack move speed: Min **4%** | Max **20%**
+* Attack range: Min +**5%** | Max +**28%**
+* Attack speed: Min +**5%** | Max +**20%**
+* Mining range: Min +**1** | Max +**2**
+* Tool damage: Min +**6** | Max +**50**
+* Tool damage (percentage): Min +**3%** | Max +**25%**
+
+Loot Pool:
+* Basic cave chest: 10%
+
+## Battle <img width="32" height="32" alt="BodyPickaxeBattle" src="https://github.com/user-attachments/assets/855656bb-ee1f-4a13-95b4-7b4de0669089" />
+
+* Unlock level: Demonic
+* Attack damage: +**85%**
+* Attack speed: +**15%**
+* Tool damage: -**50%**
+
+Possible modifiers:
+* Damage bonus: Min +**5%** | Max +**30%**
+* Armor penetration: Min +**1** | Max +**5**
+* Crit Chance: Min +**3%** | Max +**15%**
+* Knockback: Min +**20** | Max +**120**
+* Attack move speed: Min **4%** | Max **20%**
+* Attack range: Min +**5%** | Max +**28%**
+* Attack speed: Min +**5%** | Max +**20%**
+* Mining range: Min +**1** | Max +**2**
+* Tool damage: Min +**6** | Max +**50**
+* Tool damage (percentage): Min +**3%** | Max +**25%**
+
+Loot Pool:
+* Dungeon chest: 10%
+* Queen Spider: 15%
+
+## Mini <img width="32" height="32" alt="BodyPickaxeMini" src="https://github.com/user-attachments/assets/29ca45fa-6917-41dc-9236-61ff2c3a0b8b" />
+
+* Unlock level: Demonic
+* Attack speed: +**147%**
+* Attack range: -**65%**
+* Attack damage: -**50%**
+* Tool damage: -**50%**
+* Tool range: -**2**
+
+Possible modifiers:
+* Damage bonus: Min +**5%** | Max +**30%**
+* Armor penetration: Min +**1** | Max +**5**
+* Crit Chance: Min +**3%** | Max +**15%**
+* Knockback: Min +**20** | Max +**120**
+* Attack move speed: Min **4%** | Max **20%**
+* Attack range: Min +**5%** | Max +**28%**
+* Attack speed: Min +**5%** | Max +**20%**
+* Mining range: Min +**1** | Max +**2**
+* Tool damage: Min +**6** | Max +**50**
+* Tool damage (percentage): Min +**3%** | Max +**25%**
+
+## Accelerating <img width="32" height="32" alt="BodyPickaxeAccelerating" src="https://github.com/user-attachments/assets/7420fa7c-55d4-45af-9327-bb5c312e3019" />
+
+* Unlock level: Demonic
+* Attack speed: -**10%**
+* Acceleration Ability:
+  * Each object broken adds +1 stack of acceleration.
+  * Right-click to consume all stacks and boost mining for 10 seconds
+  * Boost adds +**1%** mining speed and +**1%** tool damage per stack
+  * Stacks cap at 100
+  * Stacks degrade at a rate of `15 * Math.max(0.3F, 1F - ((float) buff.getStacks() / 100))` seconds per stack
+  * All stacks are cleared after 60 seconds of not gaining a stack
+
+Possible modifiers:
+* Damage bonus: Min +**5%** | Max +**30%**
+* Armor penetration: Min +**1** | Max +**5**
+* Crit Chance: Min +**3%** | Max +**15%**
+* Knockback: Min +**20** | Max +**120**
+* Attack move speed: Min **4%** | Max **20%**
+* Attack range: Min +**5%** | Max +**28%**
+* Attack speed: Min +**5%** | Max +**20%**
+* Mining range: Min +**1** | Max +**2**
+* Tool damage: Min +**6** | Max +**50**
+* Tool damage (percentage): Min +**3%** | Max +**25%**
+
+Loot Pool:
+* Swamp Cave chest: 10%
+* Void Wizard: 15%
+
+## Dowsing <img width="32" height="32" alt="BodyPickaxeDowsing" src="https://github.com/user-attachments/assets/3f088936-9d0f-4b44-a0e4-c88e0100a582" />
+
+* Unlock level: Tungsten
+* Dowsing Ability:
+  * Right-click to shoot off particles in the direction of the nearest ore
+  * Particles are colored to match the detected ore
+  * Each use adds a stack of exhaustion, with each stack adding -**5%** mining speed and -**5%** move speed
+  * A maximum of **5** stacks can be gained before the ability can not be used
+  * Stacks decay at a rate of 10 seconds per stack
+
+Possible modifiers:
+* Damage bonus: Min +**5%** | Max +**30%**
+* Armor penetration: Min +**1** | Max +**5**
+* Crit Chance: Min +**3%** | Max +**15%**
+* Knockback: Min +**20** | Max +**120**
+* Attack move speed: Min **4%** | Max **20%**
+* Attack range: Min +**5%** | Max +**28%**
+* Attack speed: Min +**5%** | Max +**20%**
+* Mining range: Min +**1** | Max +**2**
+* Tool damage: Min +**6** | Max +**50**
+* Tool damage (percentage): Min +**3%** | Max +**25%**
+
+Loot Pool:
+* Deep Cave chest: 10%
+* Reaper: 20%
+
+## Specialized <img width="32" height="32" alt="BodyPickaxeVein" src="https://github.com/user-attachments/assets/0f8d378b-801a-4328-8bf2-4a61b98c4512" />
+
+* Unlock level: Tungsten
+* Mines entire ore veins at once
+* Tool tier: -**1**
+* Attack speed: -**10%**
+* Tool damage: -**15%**
+
+Possible modifiers:
+* Damage bonus: Min +**5%** | Max +**30%**
+* Armor penetration: Min +**1** | Max +**5**
+* Crit Chance: Min +**3%** | Max +**15%**
+* Knockback: Min +**20** | Max +**120**
+* Attack move speed: Min **4%** | Max **20%**
+* Attack range: Min +**5%** | Max +**28%**
+* Attack speed: Min +**5%** | Max +**20%**
+* Mining range: Min +**1** | Max +**2**
+* Tool damage: Min +**6** | Max +**50**
+* Tool damage (percentage): Min +**3%** | Max +**25%**
+
+Loot Pool:
+* Deep Desert Cave chest: 10%
 
 # Shafts
